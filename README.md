@@ -1,5 +1,7 @@
 # Weather
 
+**[Live demo](https://surya0901.github.io/weather/)**
+
 Search for a city and get current conditions and a seven day forecast. Plain JavaScript on the free [Open-Meteo](https://open-meteo.com/) API, which needs no key or account.
 
 ![Day and night views of the forecast](docs/day-night.png)
