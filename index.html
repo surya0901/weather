@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weather</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23e8a33d'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-sky="day">
+    <main>
+      <form id="search" class="search" role="search" autocomplete="off">
+        <label class="sr" for="q">City</label>
+        <input id="q" type="search" placeholder="Search for a city" aria-controls="results" />
+        <div class="units" role="group" aria-label="Units">
+          <button type="button" data-unit="C" aria-pressed="true">°C</button>
+          <button type="button" data-unit="F" aria-pressed="false">°F</button>
+        </div>
+        <ul id="results" class="results" hidden></ul>
+      </form>
+
+      <p id="message" class="message" role="status" aria-live="polite">Search for a city to see its weather.</p>
+
+      <section id="now" class="now" hidden>
+        <p id="place" class="place"></p>
+        <div class="headline">
+          <span id="temp" class="temp"></span>
+          <span id="icon" class="icon" aria-hidden="true"></span>
+        </div>
+        <p id="summary" class="summary"></p>
+        <dl class="facts">
+          <div><dt>Feels like</dt><dd id="feels"></dd></div>
+          <div><dt>Wind</dt><dd id="wind"></dd></div>
+          <div><dt>Humidity</dt><dd id="humidity"></dd></div>
+        </dl>
+      </section>
+
+      <ol id="week" class="week" hidden></ol>
+      <p class="credit">Data from <a href="https://open-meteo.com/">Open-Meteo</a></p>
+    </main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
